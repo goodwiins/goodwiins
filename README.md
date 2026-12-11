@@ -47,8 +47,8 @@ In development; the complete build workflow is still being developed.
 
 ## Recently updated
 
-- [NOUS-Research-Assistant](https://github.com/goodwiins/NOUS-Research-Assistant) · *Python*
 - [kinmerge](https://github.com/goodwiins/kinmerge) — Merge two family trees in your browser. One confirmed ancestor unlocks the tree. Built on Relate (Neo4j) WASM. · *TypeScript*
+- [NOUS-Research-Assistant](https://github.com/goodwiins/NOUS-Research-Assistant) · *Python*
 - [prompt-injection-defense](https://github.com/goodwiins/prompt-injection-defense) · *Jupyter Notebook*
 - [job-hunt-skill](https://github.com/goodwiins/job-hunt-skill) — Claude Code skill: find fresh early-career jobs from public sources, verify against live ATS APIs, and apply through Jobright with review-before-submit · *Python*
 - [carla-macos-setup](https://github.com/goodwiins/carla-macos-setup) — CARLA 0.9.15 on Apple Silicon with Sikarugir, D3DMetal, Colima, and a Docker Python client · *Python*
