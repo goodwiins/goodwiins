@@ -47,9 +47,9 @@ In development; the complete build workflow is still being developed.
 
 ## Recently updated
 
+- [mastra-factory](https://github.com/goodwiins/mastra-factory) · *TypeScript*
 - [swe-factory](https://github.com/goodwiins/swe-factory) — SWE factory: helper, hooks, agents and skills that turn a request into a reviewed draft PR · *Python*
 - [NOUS-Research-Assistant](https://github.com/goodwiins/NOUS-Research-Assistant) · *Python*
-- [mastra-factory](https://github.com/goodwiins/mastra-factory) · *TypeScript*
 - [swe-factory-app](https://github.com/goodwiins/swe-factory-app) — Native macOS app for managing Herdr agents and SWE Factory jobs across Macs over SSH, including Thunderbolt networking. · *Swift*
 - [kinmerge](https://github.com/goodwiins/kinmerge) — Merge two family trees in your browser. One confirmed ancestor unlocks the tree. Built on Relate (Neo4j) WASM. · *TypeScript*
 
